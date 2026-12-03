@@ -8,9 +8,8 @@ List<Produk> katalog = [];
 int nomor = 1;
 
 void main() {
-  bool jalan = true;
 
-  while (jalan) {
+  while (true) {
     tampilmenu();
     stdout.write('Pilih menu (1/2/3): ');
     String? pilihan = stdin.readLineSync();
@@ -76,7 +75,7 @@ void tambahproduk() {
     }
 
     // Buat objek Produksususteril
-    Produksususteril susuSteril = Produksususteril(
+    var susuSteril = Produksususteril(
       id: nomor,
       nama: nama,
       harga: harga,
@@ -104,7 +103,7 @@ void tambahproduk() {
     String rasa = stdin.readLineSync() ?? '';
 
     // Buat objek Produksusuuht
-    Produksusuuht susuUht = Produksusuuht(
+    var susuUht = Produksusuuht(
       id: nomor,
       nama: nama,
       harga: harga,
